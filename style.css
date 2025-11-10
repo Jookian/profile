@@ -1,0 +1,89 @@
+body {
+   background-color: aliceblue;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   color: rgb(46, 47, 48);
+   font-size: medium;
+   line-height: normal;
+}
+
+h1, h2, h3 {
+color: black;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+a:hover {
+color: #393064;
+}
+
+a{
+text-decoration: none;
+color: #5D5292;
+font-size: large;
+}
+
+h2{
+color: #393064;
+}
+
+.card{
+  background-color: #FFFFFF;
+  border-radius: 4px;
+  box-shadow: 10px 5px 5px rgb(219, 214, 214);
+  padding: 30px auto;
+  margin: 30px auto;
+  margin-top: 50px;
+  padding-top: 30px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.container {
+  width: 500px;   /* Définit la largeur */
+  margin: 0 auto; /* Définit automatiquement les marges à gauche/droite */
+}
+
+.list-inline {
+  list-style: none;
+ padding: 10px;
+  display: inline-block;
+}
+
+ul{
+  padding-left: 0%;
+}
+
+.btn-purple{
+  background-color: #ccc4f3;
+  border-radius: 4px;
+  padding: 13px;
+  box-shadow: 5px 5px 5px rgb(219, 214, 214);
+}
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
